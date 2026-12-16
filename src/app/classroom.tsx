@@ -248,7 +248,7 @@ export default function ClassroomWorkspace({ classes, season, profile }: { class
             <div className="class-attendance-footer"><span>Je kunt de presentie later nog aanpassen.</span><span>{roster.length} kinderen</span></div>
           </section></>}
         </>}
-        {showPrograms && <TeacherPrograms profileId={profile.id} classId={activeClass.id} classGrade={activeClass.grade} seasonId={season.id}/>}
+        {showPrograms && <TeacherPrograms profileId={profile.id} classId={activeClass.id} classGrade={activeClass.grade} seasonId={season.id} seasonStartDate={season.start_date}/>}
         <footer><span>© GKU-PKN · Zondagsschool</span><span><span className="footer-dot"/> Beveiligde opslag</span></footer>
       </div>
     </section>
