@@ -129,3 +129,30 @@
 @media(max-width:900px){.admin-grid{grid-template-columns:1fr}}
 @media(max-width:700px){.compact-admin-form{grid-template-columns:1fr 100px 80px}.compact-admin-form .button{grid-column:1/-1}.admin-panel{padding:14px}.child-directory-toolbar{align-items:stretch;flex-direction:column}.child-directory-toolbar>span{padding-bottom:0}.child-directory-list li{align-items:flex-start}.child-edit-modal{padding:18px}.missing-streets-box{flex-direction:column}.missing-streets-box .button{width:100%;justify-content:center}.program-stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.program-toolbar{align-items:stretch;flex-direction:column}.program-toolbar label{width:100%}.teacher-programs{padding:13px}.teacher-program-tabs{gap:5px}}
 @media print{@page{size:A4 portrait;margin:15.1mm 7.2mm 0}.app-shell,.modal-backdrop{display:none!important}body{margin:0;background:#fff!important}.print-sticker-sheet{display:grid!important;grid-template-columns:repeat(3,63.5mm);grid-auto-rows:38.1mm;column-gap:2.5mm;row-gap:0;width:195.5mm;margin:0;padding:0}.print-sticker{visibility:visible!important}}
+
+/* Small usability refinements shared by the desktop and phone layouts. */
+:where(a,button,input,select,textarea,[tabindex]):focus-visible{outline:3px solid #7bb9aa;outline-offset:2px}
+:where(button,a){-webkit-tap-highlight-color:transparent}
+.admin-list li>div{min-width:0;overflow-wrap:anywhere}
+.admin-list li>label{min-width:0}
+.admin-tabs{scrollbar-width:thin;scrollbar-color:#d7e2dc transparent}
+.calendar-activity-form{margin:18px 0;padding:14px;border:1px solid #e8eee8;border-radius:10px;background:#fbfdfb}
+.calendar-activity-form h3{font:600 12px Manrope,sans-serif;color:#34483c;margin:0}
+.calendar-activity-form .admin-help{margin:6px 0 0}
+.calendar-activity-form .program-toolbar{margin-bottom:0}
+@media(max-width:580px){
+  .connected-shell .admin-tabs,.connected-shell .program-tabs,.connected-shell .teacher-program-tabs{flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-x:contain;padding:2px 2px 8px;margin-right:-2px;scrollbar-width:none}
+  .connected-shell .admin-tabs::-webkit-scrollbar{display:none}
+  .connected-shell .admin-tabs>.button{flex:0 0 auto;min-height:40px}
+  .connected-shell .admin-list li{align-items:flex-start;gap:8px;flex-wrap:wrap;padding:10px 3px}
+  .connected-shell .admin-list li>div{flex:1 1 180px}
+  .connected-shell .admin-list li>.button,.connected-shell .admin-list li>.text-button{min-height:38px}
+  .connected-shell .admin-form input,.connected-shell .admin-form select,.connected-shell .admin-form textarea,.connected-shell .program-toolbar input,.connected-shell .program-toolbar select,.connected-shell .classroom-select select,.connected-shell .sunday-picker select,.auth-form input,.auth-form select{font-size:16px;min-height:44px}
+  .connected-shell .sunday-picker{width:100%;max-width:100%;height:44px}
+  .connected-shell .sunday-picker select{flex:1;max-width:none}
+  .connected-shell .attendance-choice{min-height:40px;padding:0 11px;font-size:11px}
+  .connected-shell .button,.auth-card .button{min-height:44px}
+  .calendar-activity-form{padding:12px;margin:14px 0}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
