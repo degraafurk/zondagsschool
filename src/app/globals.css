@@ -201,4 +201,35 @@
   .classroom-toolbar.is-editing .classroom-toolbar-actions{width:100%;justify-content:stretch}
   .classroom-toolbar.is-editing .classroom-toolbar-actions .button{flex:1 1 0}
 }
+@media(max-width:580px){
+  .connected-shell{--ink:#25212d;--muted:#46524c}
+  .connected-shell .page-heading h1{font-size:27px}
+  .connected-shell .page-heading p{font-size:15px;line-height:1.55;color:#46524c}
+  .connected-shell .topbar-left{font-size:13px;color:#46524c}
+  .connected-shell .panel-heading h2,.connected-shell .class-summary-card h2{font-size:17px}
+  .connected-shell .panel-kicker{font-size:10px;letter-spacing:.8px;color:#46564d}
+  .connected-shell .admin-help{font-size:14px;line-height:1.6;color:#414e47}
+  .connected-shell .admin-form label,.connected-shell .program-toolbar label,.connected-shell .classroom-select label,.connected-shell .classroom-select>span{font-size:14px;color:#39473f}
+  .connected-shell .admin-list li{font-size:15px;color:#292f2b}
+  .connected-shell .admin-list li b{font-size:15px;color:#252c27}
+  .connected-shell .admin-list li small,.connected-shell .admin-list li>span{font-size:13px;line-height:1.5;color:#46524c}
+  .connected-shell .text-button,.connected-shell .admin-delete{font-size:13px}
+  .connected-shell .button{font-size:14px}
+  .connected-shell .button.small{font-size:13px}
+  .connected-shell .connected-notice{font-size:14px;color:#293d31}
+  .connected-shell .connected-mobile-nav button{font-size:12px;color:#35433b}
+  .connected-shell .teacher-program-tabs .button{font-size:13px;line-height:1.25}
+  .connected-shell .class-summary-card small{font-size:10px;color:#46564d}
+  .connected-shell .class-summary-card span,.connected-shell .class-attendance-footer{font-size:13px;color:#46524c}
+  .connected-shell .candidate-name b{font-size:15px;color:#252c27}
+  .connected-shell .candidate-name small{font-size:13px;color:#46524c}
+  .connected-shell .candidate-heading h3{font-size:15px}
+  .connected-shell .candidate-heading p,.connected-shell .builder-intro,.connected-shell .class-builder-footer>span{font-size:13px;line-height:1.55;color:#46524c}
+  .connected-shell .candidate-tag{font-size:11px;color:#2d6542}
+  .connected-shell .no-candidates{font-size:14px;line-height:1.6;color:#414e47}
+  .connected-shell .attendance-choice{font-size:13px}
+  .connected-shell .stat-top,.connected-shell .stat-detail{font-size:13px;color:#46524c}
+  .connected-shell .program-stat small,.connected-shell .program-stat span{font-size:12px;color:#46524c}
+  .connected-shell .classroom-select select,.connected-shell .sunday-picker select{font-size:16px}
+}
 
