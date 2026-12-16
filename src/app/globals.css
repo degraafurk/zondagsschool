@@ -192,6 +192,13 @@
 }
 .connected-shell .roster-row .candidate-name{width:auto;min-width:0;flex:1}
 @media(max-width:700px){.connected-shell .attendance-actions{margin-left:0}}
+.forecast-panel{padding:16px;border:1px solid var(--line);border-radius:11px;background:#fff;box-shadow:var(--shadow)}
+.forecast-total{font:700 18px Manrope,sans-serif;color:#245f3a;white-space:nowrap}
+.forecast-school-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:14px}
+.forecast-school-card{padding:14px;box-shadow:none}
+.forecast-school-card h3{font:600 14px Manrope,sans-serif;color:#2d3b32;margin:0}
+.forecast-school-card .panel-heading>span{font-size:12px;font-weight:700;color:#245f3a}
+@media(max-width:580px){.forecast-panel{padding:13px}.forecast-panel>.panel-heading{align-items:flex-start}.forecast-total{font-size:15px}.forecast-school-grid{grid-template-columns:1fr;gap:10px}.forecast-school-card{padding:12px}}
 @media(max-width:580px){
   .classroom-toolbar{grid-template-columns:minmax(0,1fr) auto;gap:10px}
   .classroom-toolbar .classroom-select{min-width:0}
