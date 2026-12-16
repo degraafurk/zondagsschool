@@ -190,6 +190,8 @@
   .connected-shell .teacher-program-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;flex-wrap:initial;overflow:visible;overscroll-behavior-x:auto;padding:2px 0 8px;margin-right:0}
   .connected-shell .teacher-program-tabs .button{width:100%;min-width:0;min-height:44px;padding:7px 3px;white-space:normal;text-align:center;line-height:1.2;font-size:11px}
 }
+.connected-shell .roster-row .candidate-name{width:auto;min-width:0;flex:1}
+@media(max-width:700px){.connected-shell .attendance-actions{margin-left:0}}
 @media(max-width:580px){
   .classroom-toolbar{grid-template-columns:minmax(0,1fr) auto;gap:10px}
   .classroom-toolbar .classroom-select{min-width:0}
