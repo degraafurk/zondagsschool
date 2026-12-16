@@ -141,6 +141,29 @@
 .calendar-activity-form .admin-help{margin:6px 0 0}
 .calendar-activity-form .program-toolbar{margin-bottom:0}
 @media(max-width:580px){
+  .connected-shell{--ink:#292432;--muted:#59636b}
+  .connected-shell .topbar-left{font-size:12px;color:#59636b}
+  .connected-shell .page-heading h1{font-size:25px}
+  .connected-shell .page-heading p{font-size:14px;line-height:1.55;color:#59636b}
+  .connected-shell .eyebrow{font-size:10px;color:#58675e}
+  .connected-shell .panel-heading h2,.connected-shell .class-summary-card h2{font-size:16px}
+  .connected-shell .panel-kicker,.connected-shell .class-summary-card small{font-size:9px;color:#59675f}
+  .connected-shell .admin-help{font-size:13px;line-height:1.65;color:#53615b}
+  .connected-shell .admin-form label,.connected-shell .program-toolbar label,.connected-shell .classroom-select label{font-size:13px;color:#4b5952}
+  .connected-shell .admin-list li{font-size:13px;color:#36443d}
+  .connected-shell .admin-list li b{font-size:13px;color:#303d36}
+  .connected-shell .admin-list li small,.connected-shell .admin-list li>span{font-size:12px;line-height:1.5;color:#59655f}
+  .connected-shell .text-button,.connected-shell .admin-delete{font-size:12px}
+  .connected-shell .button{font-size:13px}
+  .connected-shell .button.small{font-size:12px}
+  .connected-shell .connected-notice{font-size:13px;line-height:1.5}
+  .connected-shell .connected-mobile-nav button{font-size:11px;color:#4b5952}
+  .connected-shell .teacher-program-tabs .button{font-size:12px}
+  .connected-shell .class-summary-card span,.connected-shell .class-attendance-footer{font-size:12px;color:#59655f}
+  .connected-shell .candidate-name b{font-size:13px;color:#303d36}
+  .connected-shell .candidate-name small{font-size:12px;color:#59655f}
+  .connected-shell .attendance-choice{font-size:12px}
+  .connected-shell .stat-top,.connected-shell .stat-detail{font-size:12px;color:#59655f}
   .connected-shell .admin-tabs,.connected-shell .program-tabs,.connected-shell .teacher-program-tabs{flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-x:contain;padding:2px 2px 8px;margin-right:-2px;scrollbar-width:none}
   .connected-shell .admin-tabs::-webkit-scrollbar{display:none}
   .connected-shell .admin-tabs>.button{flex:0 0 auto;min-height:40px}
